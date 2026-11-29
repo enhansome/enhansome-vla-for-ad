@@ -156,7 +156,7 @@
                 "open_issues": 47,
                 "owner": "woven-by-toyota",
                 "repo": "l5kit",
-                "stars": 881,
+                "stars": 880,
                 "topics": [
                   "autonomous-vehicles",
                   "machine-learning",
@@ -238,7 +238,7 @@
                 "open_issues": 5,
                 "owner": "NVlabs",
                 "repo": "BEV-Planner",
-                "stars": 261,
+                "stars": 262,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:17:23.797Z"
@@ -335,7 +335,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2025-10-29T03:13:35Z",
-                "open_issues": 127,
+                "open_issues": 128,
                 "owner": "OpenDriveLab",
                 "repo": "UniAD",
                 "stars": 4831,
@@ -481,7 +481,7 @@
                 "open_issues": 37,
                 "owner": "swc-17",
                 "repo": "SparseDrive",
-                "stars": 1031,
+                "stars": 1032,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:17:23.797Z"
@@ -863,7 +863,7 @@
                 "open_issues": 6,
                 "owner": "YvanYin",
                 "repo": "DrivingWorld",
-                "stars": 246,
+                "stars": 247,
                 "topics": [
                   "autonomous-driving",
                   "driving-world-model",
@@ -1074,10 +1074,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2024-04-12T08:22:17Z",
-                "open_issues": 27,
+                "open_issues": 29,
                 "owner": "wzzheng",
                 "repo": "OccWorld",
-                "stars": 600,
+                "stars": 601,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:17:23.797Z"
@@ -1502,7 +1502,7 @@
                 "open_issues": 0,
                 "owner": "adept-thu",
                 "repo": "ActWorld-JEPA",
-                "stars": 83,
+                "stars": 92,
                 "topics": [
                   "autonomous-driving",
                   "jepa",
@@ -2342,7 +2342,7 @@
                 "open_issues": 14,
                 "owner": "QwenLM",
                 "repo": "Qwen-Drive-1.0",
-                "stars": 572,
+                "stars": 573,
                 "topics": []
               },
               "first_seen": "2026-10-05T01:14:04.656Z"
@@ -2663,7 +2663,7 @@
                 "open_issues": 1,
                 "owner": "Sta8is",
                 "repo": "DINO-Foresight",
-                "stars": 182,
+                "stars": 183,
                 "topics": [
                   "autonomous-driving",
                   "future-prediction",
@@ -2799,7 +2799,7 @@
                 "open_issues": 466,
                 "owner": "waymo-research",
                 "repo": "waymo-open-dataset",
-                "stars": 3440,
+                "stars": 3441,
                 "topics": [
                   "autonomous-driving",
                   "dataset"
@@ -2925,7 +2925,7 @@
                 "open_issues": 466,
                 "owner": "waymo-research",
                 "repo": "waymo-open-dataset",
-                "stars": 3440,
+                "stars": 3441,
                 "topics": [
                   "autonomous-driving",
                   "dataset"
@@ -3411,7 +3411,7 @@
                 "id": 1136438386,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-11-28T00:59:28Z",
+                "last_commit": "2026-11-28T23:16:35Z",
                 "open_issues": 1,
                 "owner": "Mi3-Lab",
                 "repo": "doPlan",
@@ -3682,7 +3682,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:11:46.502Z",
+    "last_updated": "2026-11-29T03:13:13.268Z",
     "original_repository_info": {
       "archived": false,
       "description": "🌐 Vision-Language-Action Models for Autonomous Driving: Past, Present, and Future",
