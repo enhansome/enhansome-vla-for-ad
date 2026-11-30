@@ -212,7 +212,7 @@
                 "open_issues": 0,
                 "owner": "autonomousvision",
                 "repo": "transfuser",
-                "stars": 1616,
+                "stars": 1615,
                 "topics": [
                   "autonomous-driving",
                   "imitation-learning",
@@ -280,7 +280,7 @@
                 "open_issues": 1,
                 "owner": "OpenDriveLab",
                 "repo": "SimScale",
-                "stars": 343,
+                "stars": 344,
                 "topics": [
                   "autonomous-driving",
                   "co-training",
@@ -393,7 +393,7 @@
                 "open_issues": 26,
                 "owner": "OpenDriveLab",
                 "repo": "OccNet",
-                "stars": 708,
+                "stars": 707,
                 "topics": [
                   "3d-object-detection",
                   "3d-occupancy",
@@ -502,7 +502,7 @@
                 "open_issues": 31,
                 "owner": "hustvl",
                 "repo": "DiffusionDrive",
-                "stars": 1544,
+                "stars": 1545,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:17:23.797Z"
@@ -1502,7 +1502,7 @@
                 "open_issues": 0,
                 "owner": "adept-thu",
                 "repo": "ActWorld-JEPA",
-                "stars": 92,
+                "stars": 101,
                 "topics": [
                   "autonomous-driving",
                   "jepa",
@@ -2105,7 +2105,7 @@
                 "open_issues": 26,
                 "owner": "xiaomi-mlab",
                 "repo": "Orion",
-                "stars": 673,
+                "stars": 675,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:17:23.797Z"
@@ -2342,7 +2342,7 @@
                 "open_issues": 14,
                 "owner": "QwenLM",
                 "repo": "Qwen-Drive-1.0",
-                "stars": 573,
+                "stars": 576,
                 "topics": []
               },
               "first_seen": "2026-10-05T01:14:04.656Z"
@@ -3411,7 +3411,7 @@
                 "id": 1136438386,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-11-28T23:16:35Z",
+                "last_commit": "2026-11-29T23:39:04Z",
                 "open_issues": 1,
                 "owner": "Mi3-Lab",
                 "repo": "doPlan",
@@ -3682,7 +3682,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T03:13:13.268Z",
+    "last_updated": "2026-11-30T03:40:46.203Z",
     "original_repository_info": {
       "archived": false,
       "description": "🌐 Vision-Language-Action Models for Autonomous Driving: Past, Present, and Future",
