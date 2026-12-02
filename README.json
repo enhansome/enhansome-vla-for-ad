@@ -245,7 +245,7 @@
             },
             {
               "node_type": "item",
-              "title": "TrajDiff",
+              "title": "TrajBEVAD",
               "description": "TrajDiff: End-to-End Autonomous Driving without Perception Annotation arXiv 2025 -",
               "children": [],
               "repo_info": {
@@ -258,7 +258,7 @@
                 "last_commit": "2026-05-28T02:19:43Z",
                 "open_issues": 0,
                 "owner": "TabGuigui",
-                "repo": "TrajDiff",
+                "repo": "TrajBEVAD",
                 "stars": 20,
                 "topics": []
               },
@@ -280,7 +280,7 @@
                 "open_issues": 1,
                 "owner": "OpenDriveLab",
                 "repo": "SimScale",
-                "stars": 343,
+                "stars": 344,
                 "topics": [
                   "autonomous-driving",
                   "co-training",
@@ -338,7 +338,7 @@
                 "open_issues": 128,
                 "owner": "OpenDriveLab",
                 "repo": "UniAD",
-                "stars": 4832,
+                "stars": 4834,
                 "topics": [
                   "autonomous-driving",
                   "autonomous-driving-framework",
@@ -369,7 +369,7 @@
                 "open_issues": 78,
                 "owner": "hustvl",
                 "repo": "VAD",
-                "stars": 1398,
+                "stars": 1399,
                 "topics": [
                   "autonomous-driving",
                   "end-to-end"
@@ -502,7 +502,7 @@
                 "open_issues": 31,
                 "owner": "hustvl",
                 "repo": "DiffusionDrive",
-                "stars": 1543,
+                "stars": 1544,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:17:23.797Z"
@@ -523,7 +523,7 @@
                 "open_issues": 18,
                 "owner": "YvanYin",
                 "repo": "GoalFlow",
-                "stars": 433,
+                "stars": 434,
                 "topics": [
                   "autonomous-driving",
                   "end-to-end-driving",
@@ -811,7 +811,7 @@
                 "open_issues": 14,
                 "owner": "OpenDriveLab",
                 "repo": "DriveAGI",
-                "stars": 811,
+                "stars": 812,
                 "topics": [
                   "autonomous-driving",
                   "embodied-ai",
@@ -892,7 +892,7 @@
                 "open_issues": 8,
                 "owner": "Kevin-thu",
                 "repo": "Epona",
-                "stars": 396,
+                "stars": 398,
                 "topics": [
                   "autonomous-driving",
                   "diffusion-models",
@@ -1235,7 +1235,7 @@
                 "open_issues": 14,
                 "owner": "PeidongLi",
                 "repo": "SSR",
-                "stars": 279,
+                "stars": 280,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:17:23.797Z"
@@ -1502,7 +1502,7 @@
                 "open_issues": 0,
                 "owner": "adept-thu",
                 "repo": "ActWorld-JEPA",
-                "stars": 117,
+                "stars": 120,
                 "topics": [
                   "autonomous-driving",
                   "jepa",
@@ -1585,7 +1585,7 @@
                 "open_issues": 47,
                 "owner": "OpenDriveLab",
                 "repo": "DriveLM",
-                "stars": 1353,
+                "stars": 1354,
                 "topics": [
                   "autonomous-driving",
                   "chain-of-thought",
@@ -1616,7 +1616,7 @@
                 "open_issues": 3,
                 "owner": "sled-group",
                 "repo": "driVLMe",
-                "stars": 71,
+                "stars": 72,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:17:23.797Z"
@@ -1779,7 +1779,7 @@
                 "open_issues": 84,
                 "owner": "NVlabs",
                 "repo": "OmniDrive",
-                "stars": 655,
+                "stars": 656,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:17:23.797Z"
@@ -1993,7 +1993,7 @@
                 "open_issues": 0,
                 "owner": "Tsinghua-MARS-Lab",
                 "repo": "DriveMA",
-                "stars": 25,
+                "stars": 26,
                 "topics": []
               },
               "first_seen": "2026-10-16T00:42:17.697Z"
@@ -2126,7 +2126,7 @@
                 "open_issues": 25,
                 "owner": "RenzKa",
                 "repo": "simlingo",
-                "stars": 481,
+                "stars": 482,
                 "topics": [
                   "autonomous-driving",
                   "carla",
@@ -2321,7 +2321,7 @@
                 "open_issues": 3,
                 "owner": "AFARI-Research",
                 "repo": "ChainFlow-VLA",
-                "stars": 59,
+                "stars": 60,
                 "topics": []
               },
               "first_seen": "2026-10-25T00:29:50.905Z"
@@ -2342,7 +2342,7 @@
                 "open_issues": 14,
                 "owner": "QwenLM",
                 "repo": "Qwen-Drive-1.0",
-                "stars": 580,
+                "stars": 582,
                 "topics": []
               },
               "first_seen": "2026-10-05T01:14:04.656Z"
@@ -2688,7 +2688,7 @@
                 "open_issues": 13,
                 "owner": "xiaomi-research",
                 "repo": "recogdrive",
-                "stars": 637,
+                "stars": 638,
                 "topics": [
                   "autonomous-driving",
                   "diffusion-policy",
@@ -2796,10 +2796,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-01-08T22:00:08Z",
-                "open_issues": 424,
+                "open_issues": 405,
                 "owner": "waymo-research",
                 "repo": "waymo-open-dataset",
-                "stars": 3443,
+                "stars": 3445,
                 "topics": [
                   "autonomous-driving",
                   "dataset"
@@ -2823,7 +2823,7 @@
                 "open_issues": 103,
                 "owner": "motional",
                 "repo": "nuplan-devkit",
-                "stars": 1055,
+                "stars": 1056,
                 "topics": [
                   "autonomous-driving",
                   "machine-learning",
@@ -2899,7 +2899,7 @@
                 "open_issues": 6,
                 "owner": "worldbench",
                 "repo": "RoboBEV",
-                "stars": 427,
+                "stars": 426,
                 "topics": [
                   "3d-detection",
                   "autonomous-driving",
@@ -2922,10 +2922,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-01-08T22:00:08Z",
-                "open_issues": 424,
+                "open_issues": 405,
                 "owner": "waymo-research",
                 "repo": "waymo-open-dataset",
-                "stars": 3443,
+                "stars": 3445,
                 "topics": [
                   "autonomous-driving",
                   "dataset"
@@ -2949,7 +2949,7 @@
                 "open_issues": 0,
                 "owner": "VAIL-UCLA",
                 "repo": "NavSafe-infty",
-                "stars": 60,
+                "stars": 61,
                 "topics": []
               },
               "first_seen": "2026-10-16T00:42:17.697Z"
@@ -2966,7 +2966,7 @@
                 "id": 1223800129,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-01T08:06:16Z",
+                "last_commit": "2026-12-02T10:11:22Z",
                 "open_issues": 0,
                 "owner": "emb-ai",
                 "repo": "traffic-sign-bench",
@@ -3110,7 +3110,7 @@
                 "open_issues": 47,
                 "owner": "OpenDriveLab",
                 "repo": "DriveLM",
-                "stars": 1353,
+                "stars": 1354,
                 "topics": [
                   "autonomous-driving",
                   "chain-of-thought",
@@ -3282,7 +3282,7 @@
                 "open_issues": 84,
                 "owner": "NVlabs",
                 "repo": "OmniDrive",
-                "stars": 655,
+                "stars": 656,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:17:23.797Z"
@@ -3411,7 +3411,7 @@
                 "id": 1136438386,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-11-30T18:10:32Z",
+                "last_commit": "2026-12-02T14:49:05Z",
                 "open_issues": 1,
                 "owner": "Mi3-Lab",
                 "repo": "doPlan",
@@ -3436,7 +3436,7 @@
                 "open_issues": 2,
                 "owner": "aditya-ramabadran",
                 "repo": "drivingbench_harness_code",
-                "stars": 63,
+                "stars": 64,
                 "topics": [
                   "ai",
                   "cars",
@@ -3682,7 +3682,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T11:09:29.498Z",
+    "last_updated": "2026-12-02T17:48:03.518Z",
     "original_repository_info": {
       "archived": false,
       "description": "🌐 Vision-Language-Action Models for Autonomous Driving: Past, Present, and Future",
@@ -3694,7 +3694,7 @@
       "open_issues": 1,
       "owner": "worldbench",
       "repo": "awesome-vla-for-ad",
-      "stars": 534,
+      "stars": 535,
       "topics": [
         "automotive",
         "autonomous-driving",
